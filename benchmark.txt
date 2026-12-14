@@ -1,0 +1,18 @@
+Two runs per mode, 600 outer steps per run
+
+Discrete: 0.007 ms/frame
+  Wall: Tunneling
+  Stack: max penetration 0.005911 px, max speed in last 2 s 0.414187 px/s, numerical instability: no
+  Deterministic: yes
+
+CCD: 0.015 ms/frame
+  Wall: Hit, vx after contact = -1600.0 px/s
+  Steps reaching contact limit: run 1 = 0 of 600, run 2 = 0 of 600
+  Stack: max penetration 0.003008 px, max speed in last 2 s 0.009060 px/s, numerical instability: no
+  Deterministic: yes
+
+Multi-rate: 0.006 ms/frame
+  Wall: Hit, vx after contact = -1600.0 px/s
+  Normal steps: 600, fast substeps: 2400 per run
+  Stack: max penetration 0.005911 px, max speed in last 2 s 0.414187 px/s, numerical instability: no
+  Deterministic: yes
